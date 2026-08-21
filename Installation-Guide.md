@@ -186,7 +186,7 @@ cd frappe-bench
 After the frappe-bench folder is created, download frappe applications (optional)
 
 ```bash
-bench get-app payments
+bench get-app payments --branch version-15
 bench get-app https://github.com/ParaLogicTech/crm.git --branch version-15
 bench get-app https://github.com/ParaLogicTech/erpnext.git --branch version-15
 ```
