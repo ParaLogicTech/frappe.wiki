@@ -15,8 +15,8 @@ This guide is tested on Ubuntu 20.04
 ### Pre-requisites
 
 ```
-Python 3.10+ (Python 3.11+ recommended)
-Node.js 18+
+Python 3.10+ (Python 3.12+ recommended)
+Node.js 22+
 Redis 6+                                      (caching and realtime updates)
 MariaDB 10.6.6+                               (Database backend)
 yarn 1.12+                                    (js dependency manager)
@@ -70,7 +70,7 @@ source ~/.bashrc
 After nvm is installed, you may have to close your terminal and open another one. Now run the following command to install node.
 
 ```bash
-nvm install 18
+nvm install 22
 ```
 
 Verify the installation, by running:
