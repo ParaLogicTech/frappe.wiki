@@ -40,10 +40,10 @@ sudo apt install git
 sudo apt install curl
 ```
 
-**Install Python** (python3.11)
+**Install Python** (python3.12)
 
 ```bash
-sudo apt install python3 python3-dev python3.11-dev python3-setuptools python3-pip python3-distutils python3.11-venv
+sudo apt install python3.12 python3-dev python3.12-dev python3-setuptools python3-pip python3.12-venv
 ```
 
 **Install Redis Server**
